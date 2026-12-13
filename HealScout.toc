@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: HealScout
+## Notes: Floating bar with every rank of your heals; highlights the cheapest rank that covers your target's missing health. /healscout
+## Author: Stuart + Claude
+## Version: 0.1.0
+## IconTexture: Interface\Icons\Spell_Holy_Heal02
+## AddonCompartmentFunc: HealScout_OnCompartmentClick
+## SavedVariables: HealScoutDB
+
+Core.lua
+Bar.lua
+Options.lua
